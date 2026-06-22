@@ -22,24 +22,89 @@ const asset = {
         { Left: 40, Top: 60, Name: "弩", CreateLayerTypes: ["s"], AllowTypes: { t: 2 } },
         { Left: 40, Top: 60, Name: "斧", CreateLayerTypes: ["s"], AllowTypes: { t: 3 } },
 
-        // Scythe of La Pluma By Pl.e
-        {
-            Left: -250,
-            Top: -125,
-            ColorGroup: "羽毛笔",
-            Name: "羽毛笔_r",
-            Priority: 4,
-            CreateLayerTypes: ["s"],
-            AllowTypes: { t: 4 },
-        },
-        {
-            Left: -250,
-            Top: -125,
-            ColorGroup: "羽毛笔",
-            Name: "羽毛笔_s",
-            CreateLayerTypes: ["s"],
-            AllowTypes: { t: 4 },
-        },
+       // Grimson Scythe
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Flesh",
+    ColorGroup: "Flesh",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Bones",
+    ColorGroup: "Bones",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Teeth",
+    ColorGroup: "Teeth",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Sclera",
+    ColorGroup: "Sclera",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Veins",
+    ColorGroup: "Veins",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Pupils",
+    ColorGroup: "Pupils",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_EyeShine",
+    ColorGroup: "EyeShine",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Details",
+    ColorGroup: "Details",
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
+
+{
+    Left: -250,
+    Top: -125,
+    Name: "Grimson_Outline",
+    AllowColorize: false,
+    Priority: 10,
+    CreateLayerTypes: ["s"],
+    AllowTypes: { t: 4 },
+},
 
         // Excalibur of Saber By KEAINAUX
         { Left: 50, Top: 80, Name: "胜利剑", CreateLayerTypes: ["s"], AllowTypes: { t: 5 } },
